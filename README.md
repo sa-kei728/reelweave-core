@@ -11,7 +11,7 @@ The shared foundation. It defines the data that the features pass to each other,
 
 ## Data passed on
 
-- **Takes:** recordings, the range to use, and data that other features made
+- **Takes:** recordings, the range to use, the areas to blur, and data that other features made
 - **Gives:** the list of footage, and the results of the checks
 
 ## Required (rough draft)
